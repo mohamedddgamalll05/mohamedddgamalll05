@@ -2,7 +2,7 @@
 
 Artificial Intelligence & Data Science student at the Arab Academy for Science, Technology & Maritime Transport (AASTMT), Egypt.
 
-I build end-to-end projects in machine learning, data engineering and software development. Each one is evaluated honestly, tested and documented, and every README says what was my own coursework and what was improved with AI assistance.
+I build end-to-end projects in machine learning, data engineering and software development. Each one is evaluated honestly and documented, most have automated tests, and every README says what was my own coursework and what was improved with AI assistance.
 
 ### Selected projects
 
@@ -11,7 +11,7 @@ I build end-to-end projects in machine learning, data engineering and software d
 | [**smart-parking-occupancy-detection**](https://github.com/mohamedddgamalll05/smart-parking-occupancy-detection) | Deep learning, transfer learning, Grad-CAM | 96.8% test accuracy (ensemble, 1,800 held-out crops) |
 | [**nasa-web-usage-mining**](https://github.com/mohamedddgamalll05/nasa-web-usage-mining) | Clickstream ETL in pandas and PySpark, sessionization, clustering | 3.46M log lines → 305,681 sessions in 125 s |
 | [**esc50-environmental-sound-classification**](https://github.com/mohamedddgamalll05/esc50-environmental-sound-classification) | Audio ML, YAMNet embeddings, nested cross-validation | 86.1% ± 1.8% on the 5 official folds |
-| [**sales-ai-dashboard-fastapi**](https://github.com/mohamedddgamalll05/sales-ai-dashboard-fastapi) | FastAPI, MongoDB aggregations and transactions, secure auth | 20-endpoint API with pytest suite |
+| [**sales-ai-dashboard-fastapi**](https://github.com/mohamedddgamalll05/sales-ai-dashboard-fastapi) | FastAPI, MongoDB aggregations and transactions, secure auth | 21-endpoint REST API with pytest suite |
 | [**spark-performance-tuning-lab**](https://github.com/mohamedddgamalll05/spark-performance-tuning-lab) | Spark joins, partitioning, caching and skew, measured | Broadcast join 18.6 s → 10.8 s on 2.9M trips |
 | [**co2-time-series-forecasting**](https://github.com/mohamedddgamalll05/co2-time-series-forecasting) | ARIMA/SARIMA vs LSTM vs baselines under one protocol | SARIMA one-step RMSE 0.29 ppm |
 | [**egypt-realestate-intelligence**](https://github.com/mohamedddgamalll05/egypt-realestate-intelligence) | Next.js + PostgreSQL, row-level security, data quality | 23-table schema, matching engine |
