@@ -1,43 +1,76 @@
-## Mohamed Gamal
+# Mohamed Gamal
 
-Artificial Intelligence & Data Science student at the Arab Academy for Science, Technology & Maritime Transport (AASTMT), Egypt.
+**Artificial Intelligence & Data Science Student**
 
-I build end-to-end projects in machine learning, data engineering and software development. Each one is evaluated honestly and documented, most have automated tests, and every README says what was my own coursework and what was improved with AI assistance.
+Arab Academy for Science, Technology & Maritime Transport (AASTMT) | Egypt
 
-### Selected projects
+## About Me
 
-| Project | What it shows | Key result |
+I am an Artificial Intelligence and Data Science student with interests in Machine Learning, Data Engineering, Big Data Analytics and Software Development.
+
+My portfolio focuses on practical, end-to-end solutions that combine data processing, predictive modeling, intelligent systems and software engineering to solve real-world problems.
+
+I am continuously developing my technical expertise through academic projects, professional training and hands-on experimentation.
+
+## Selected Projects
+
+| Project | Technical Focus | Key Results |
 |---|---|---|
-| [**smart-parking-occupancy-detection**](https://github.com/mohamedddgamalll05/smart-parking-occupancy-detection) | Deep learning, transfer learning, Grad-CAM | 96.8% test accuracy (ensemble, 1,800 held-out crops) |
-| [**nasa-web-usage-mining**](https://github.com/mohamedddgamalll05/nasa-web-usage-mining) | Clickstream ETL in pandas and PySpark, sessionization, clustering | 3.46M log lines → 305,681 sessions in 125 s |
-| [**esc50-environmental-sound-classification**](https://github.com/mohamedddgamalll05/esc50-environmental-sound-classification) | Audio ML, YAMNet embeddings, nested cross-validation | 86.1% ± 1.8% on the 5 official folds |
-| [**sales-ai-dashboard-fastapi**](https://github.com/mohamedddgamalll05/sales-ai-dashboard-fastapi) | FastAPI, MongoDB aggregations and transactions, secure auth | 21-endpoint REST API with pytest suite |
-| [**spark-performance-tuning-lab**](https://github.com/mohamedddgamalll05/spark-performance-tuning-lab) | Spark joins, partitioning, caching and skew, measured | Broadcast join 18.6 s → 10.8 s on 2.9M trips |
-| [**co2-time-series-forecasting**](https://github.com/mohamedddgamalll05/co2-time-series-forecasting) | ARIMA/SARIMA vs LSTM vs baselines under one protocol | SARIMA one-step RMSE 0.29 ppm |
-| [**egypt-realestate-intelligence**](https://github.com/mohamedddgamalll05/egypt-realestate-intelligence) | Next.js + PostgreSQL, row-level security, data quality | 23-table schema, matching engine |
-| [**credit-card-fraud-anomaly-detection**](https://github.com/mohamedddgamalll05/credit-card-fraud-anomaly-detection) | Unsupervised anomaly detection on imbalanced data | 44 configurations compared, best F1 0.38 |
-| [**sudoku-solver-from-camera**](https://github.com/mohamedddgamalll05/sudoku-solver-from-camera) | OpenCV geometry, CNN digit recognition, search | 99.2% digit accuracy (MNIST) |
+| [**Smart Parking Occupancy Detection**](https://github.com/mohamedddgamalll05/smart-parking-occupancy-detection) | Deep Learning, Transfer Learning, Computer Vision, Grad-CAM | 96.8% test accuracy on 1,800 held-out crops |
+| [**NASA Web Usage Mining**](https://github.com/mohamedddgamalll05/nasa-web-usage-mining) | PySpark, ETL, Clickstream Analytics, Clustering | 3.46M log lines processed into 305,681 sessions in 125 seconds |
+| [**Environmental Sound Classification**](https://github.com/mohamedddgamalll05/esc50-environmental-sound-classification) | Audio Classification, YAMNet, Cross-Validation | 86.1% ± 1.8% accuracy across five official folds |
+| [**Sales AI Dashboard**](https://github.com/mohamedddgamalll05/sales-ai-dashboard-fastapi) | FastAPI, MongoDB, REST APIs, Authentication | 21-endpoint REST API with automated tests |
+| [**Spark Performance Tuning**](https://github.com/mohamedddgamalll05/spark-performance-tuning-lab) | Apache Spark, Partitioning, Caching, Join Optimization | Broadcast join runtime reduced from 18.6s to 10.8s |
+| [**CO2 Time Series Forecasting**](https://github.com/mohamedddgamalll05/co2-time-series-forecasting) | ARIMA, SARIMA, LSTM, Predictive Analytics | SARIMA one-step RMSE of 0.29 ppm |
+| [**Egypt Real Estate Intelligence**](https://github.com/mohamedddgamalll05/egypt-realestate-intelligence) | Next.js, PostgreSQL, Data Quality, Database Security | 23-table database schema and matching engine |
+| [**Credit Card Fraud Detection**](https://github.com/mohamedddgamalll05/credit-card-fraud-anomaly-detection) | Anomaly Detection, Unsupervised Learning, Imbalanced Data | 44 experimental configurations compared; best F1 of 0.38 |
+| [**Sudoku Solver from Camera**](https://github.com/mohamedddgamalll05/sudoku-solver-from-camera) | OpenCV, CNN, Image Processing, Search Algorithms | 99.2% digit recognition accuracy on MNIST |
 
-### Skills
+## Technical Skills
 
-**Programming languages:** Python · SQL · JavaScript / TypeScript · C / C++ · PHP
+### Programming Languages
+Python · SQL · JavaScript · TypeScript · C · C++ · PHP
 
-**AI and machine learning:** TensorFlow / Keras · scikit-learn · CNNs and transfer learning · RNN / LSTM · computer vision (OpenCV) · audio classification · anomaly detection · model evaluation
+### Artificial Intelligence & Machine Learning
+TensorFlow · Keras · scikit-learn · Deep Learning · CNN · RNN · LSTM · Transfer Learning · Computer Vision · OpenCV · Audio Classification · Anomaly Detection · Model Evaluation
 
-**Data science and analytics:** pandas · NumPy · statsmodels (ARIMA / SARIMA) · clustering and association rules · EDA and visualisation · Streamlit dashboards
+### Data Science & Analytics
+pandas · NumPy · statsmodels · Exploratory Data Analysis · Statistical Modeling · Time Series Forecasting · Clustering · Association Rules · Data Visualization · Streamlit
 
-**Data engineering and big data:** PySpark (DataFrames, window functions, MLlib) · ETL pipelines · Parquet · data-quality checks · Spark performance tuning
+### Data Engineering & Big Data
+Apache Spark · PySpark · Spark SQL · MLlib · ETL Pipelines · Parquet · Data Quality · Distributed Data Processing · Performance Optimization
 
-**Databases:** MongoDB · PostgreSQL / Supabase · MySQL
+### Databases
+MongoDB · PostgreSQL · MySQL · Supabase
 
-**Software development:** FastAPI · REST APIs · Next.js · Node.js / Express · pytest · secure authentication
+### Software Engineering
+FastAPI · REST APIs · Next.js · Node.js · Express · pytest · Authentication · Automated Testing
 
-**Cloud and development tools:** Git / GitHub · GitHub Actions · Jupyter · conda · VS Code
+### Development Tools
+Git · GitHub · GitHub Actions · Jupyter Notebook · Conda · Visual Studio Code
 
-### Certifications
+## Education
 
-NTI / ITIDA Machine Learning Training (120 h) · NVIDIA DLI Getting Started with Deep Learning · Huawei ICT Academy AI Basic
+**Arab Academy for Science, Technology & Maritime Transport (AASTMT)**
 
-### Contact
+Artificial Intelligence — Data Science Major
+
+Expected Graduation: 2027
+
+## Certifications & Professional Training
+
+- NTI / ITIDA — Machine Learning Training (120 Hours)
+- NVIDIA Deep Learning Institute — Getting Started with Deep Learning
+- Huawei ICT Academy — AI Basic
+
+## Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Data Engineering & Big Data
+- Predictive Analytics & Business Intelligence
+- Computer Vision & Intelligent Systems
+- Software Engineering & Application Development
+
+## Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-gamal-bb0734295)
