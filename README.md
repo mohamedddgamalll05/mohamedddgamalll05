@@ -15,12 +15,13 @@ I like turning messy, real-world data into pipelines and analyses that answer bu
 | [**sales-ai-dashboard-fastapi**](https://github.com/mohamedddgamalll05/sales-ai-dashboard-fastapi) | FastAPI + MongoDB analytics app with aggregation pipelines, indexes, transactions, salted password hashing and token auth. Also a demand-forecasting model with hold-out evaluation and a pytest suite. |
 | [**smart-parking-occupancy-detection**](https://github.com/mohamedddgamalll05/smart-parking-occupancy-detection) | TensorFlow/Keras parking-space classifier on PKLot: custom CNN vs MobileNetV2 vs EfficientNetB0 and an ensemble (96.8% test accuracy), Grad-CAM, full-lot maps. |
 | [**credit-card-fraud-anomaly-detection**](https://github.com/mohamedddgamalll05/credit-card-fraud-anomaly-detection) | Unsupervised fraud detection on 284k transactions (Isolation Forest, LOF, One-Class SVM), focused on the trade-off between recall and analyst workload. |
+| [**egypt-realestate-intelligence**](https://github.com/mohamedddgamalll05/egypt-realestate-intelligence) | Next.js + Supabase market-intelligence platform: 23-table PostgreSQL schema with row-level security, data-quality tracking (sources, verification dates, stale-data flags), validated imports and a client-matching engine. |
 
 #### Toolbox
 
 **Data & big data:** Python · pandas · PySpark (DataFrames, Spark SQL functions, MLlib) · Parquet · SQL · MongoDB
 **ML & AI:** scikit-learn · TensorFlow/Keras · OpenCV · statsmodels
-**Apps & engineering:** FastAPI · Streamlit · pytest · Git
+**Apps & engineering:** FastAPI · Next.js/TypeScript · Supabase/PostgreSQL · Streamlit · pytest · Git
 
 #### Currently learning
 Spark internals and optimisation · Hadoop/HDFS · dimensional modelling and SCD2 · data-quality frameworks · advanced SQL
